@@ -93,8 +93,8 @@
         margin: 18px 0 20px; /* 上、左右、下外边距 */
         color: var(--deep-blue);
         font-size: clamp(2rem, 5vw, 4rem); /* 字号随屏幕变化，最小 2rem，最大 4rem */
-        line-height: 1.03; /* 行高 */
-        letter-spacing: 0.02em; /* 字符间距 */
+        line-height: 1.3; /* 行高 */
+        letter-spacing: 0.08em; /* 字符间距 */
       }
       /* 区块标题 */
       h2 {
@@ -419,7 +419,7 @@
             <a class="button" href="#photography">摄影作品</a>
           </div>
         </div>
-        <div class="hero-card"><strong>GY</strong></div>
+        <div class="hero-card"><strong>ME</strong></div>
       </section>
 
       <!-- 语法解释：一个项目区域，里面有区块标题；标题下面有一个容器，放项目标题、描述和分类标签 
@@ -440,11 +440,11 @@
         </div>
         <div class="projects">
           <a class="project project-link" href="#detail-rag-literature">
-            <div class="project-meta"><span class="project-number">校内项目 · 2026.10 至今</span><span class="project-tag tag-ai-app">AI应用开发</span><span class="project-tag tag-python">Python</span></div>
+            <div class="project-meta"><span class="project-number">校内项目</span><span class="project-tag tag-ai-app">AI应用开发</span><span class="project-tag tag-python">Python</span></div>
             <div><h3>RAG 开发｜智能文献知识检索系统</h3><p>结合 MinerU、FAISS、父页面检索与模型重排序，实现文献知识检索和答案生成。</p></div>
           </a>
           <a class="project project-link" href="#detail-bert-sentiment">
-            <div class="project-meta"><span class="project-number">企业项目 · 2026.04—2026.05</span><span class="project-tag tag-deep-learning">深度学习</span><span class="project-tag tag-python">Python</span></div>
+            <div class="project-meta"><span class="project-number">企业项目</span><span class="project-tag tag-ai-app">AI应用开发</span><span class="project-tag tag-deep-learning">深度学习</span><span class="project-tag tag-python">Python</span></div>
             <div><h3>模型微调｜基于 BERT 的中文电商评论情感分类</h3><p>提取 BERT 的 CLS 特征训练分类层，实现电商直播评论正负面预测与播后量化分析。</p></div>
           </a>
           <a class="project project-link" href="#detail-beamforming">
@@ -453,6 +453,7 @@
               <span class="project-tag tag-deep-learning">深度学习</span>
               <span class="project-tag tag-antenna">天线</span>
               <span class="project-tag tag-python">Python</span>
+              
             </div>
             <div>
               <h3>基于MLP神经网络的相控阵波束指向优化算法</h3>
@@ -462,8 +463,8 @@
           <a class="project project-link" href="#detail-tally"><div class="project-meta"><span class="project-number">设计负责人</span><span class="project-tag tag-circuit">电路</span></div><div><h3>广播级摄像机Tally提示灯触发电路</h3><p>为电视转播设计并投入使用的提示灯触发方案。</p></div></a>
           <a class="project project-link" href="#detail-millimeter-antenna"><div class="project-meta"><span class="project-number">第一作者</span><span class="project-tag tag-antenna">天线</span></div><div><h3>宽带毫米波磁电偶极子天线阵列</h3><p>面向移动通信应用开展天线设计与参数优化。</p></div></a>
           <a class="project project-link" href="#detail-polarization-antenna"><div class="project-meta"><span class="project-number">第三作者</span><span class="project-tag tag-antenna">天线</span></div><div><h3>极化转换宽带圆极化微带天线</h3><p>参与仿真与论文协作的天线研究项目。</p></div></a>
-          <a class="project project-link" href="#detail-course-script"><div class="project-meta"><span class="project-number">个人工具</span><span class="project-tag tag-python">Python</span></div><div><h3>选课流程自动化辅助脚本</h3><p>用于课程信息处理与选课流程辅助的 Python 脚本。</p></div></a>
-          <a class="project project-link" href="#detail-court-script"><div class="project-meta"><span class="project-number">个人工具</span><span class="project-tag tag-python">Python</span></div><div><h3>羽毛球场地预约辅助脚本</h3><p>用于场地预约流程辅助的 Python 脚本。</p></div></a>
+          <a class="project project-link" href="#detail-course-script"><div class="project-meta"><span class="project-number">设计负责人</span><span class="project-tag tag-python">Python</span></div><div><h3>适用于天津大学选课的自动化辅助脚本（持续更新）</h3><p>适合慢手速宝宝体质。</p></div></a>
+          <a class="project project-link" href="#detail-court-script"><div class="project-meta"><span class="project-number">设计负责人</span><span class="project-tag tag-python">Python</span></div><div><h3>适用于中国传媒大学的羽毛球场地预约辅助脚本（毕业了不更了）</h3><p>适合慢手速宝宝体质。</p></div></a>
         </div>
       </section>
 
@@ -482,7 +483,8 @@
           </article>
           <article class="project">
             <span class="project-number">2026.03 — 2026.06 · 音视频技术部</span>
-            <div><h3>北京快手科技有限公司</h3><p>在音视频技术部，负责流媒体平台播控</p></div>
+            <div><h3>北京快手科技有限公司</h3><p>在音视频技术部，负责流媒体平台播控。开发中⽂电商评论情感分类智能语⾔模型，⾼效量化、分析每场直播的正负⾯评论反馈。已完成预训练模型部
+                      署、分类层微调训练和在线、离线评估，最终可实现直播实时控评、播后评论分析反馈功能。</p></div>
           </article>
           <article class="project">
             <span class="project-number">2024.07 — 2024.09 · 视频技术工程师助理</span>
@@ -513,21 +515,8 @@
         </div>
       </section>
 
-
-
-
-      <section id="contact" class="container">
-        <div class="contact">
-          <span class="eyebrow">CONTACT</span>
-          <h2>欢迎交流合作。</h2>
-          <p>欢迎通过 GitHub 联系我，交流通信、天线、人工智能与广播电视技术相关机会和项目。</p>
-          <div class="buttons"><a class="button primary" href="https://github.com/James0573" target="_blank" rel="noreferrer">访问 GitHub</a></div>
-        </div>
-      </section>
-
-
       <section id="photography" class="container">
-        <div class="contact">
+        <div class="section-head">
           
           <div>
             <span class="eyebrow">PHOTOGRAPHY</span>
@@ -536,6 +525,19 @@
           <p>拍过的一些照片，主要是风光和人像</p>
         </div>
       </section>
+
+
+      <section id="contact" class="container">
+        <div class="contact">
+          <span class="eyebrow">CONTACT</span>
+          <h2>欢迎交流合作</h2>
+          <p>欢迎通过 GitHub 联系我，交流通信、天线、人工智能与广播电视技术相关机会和项目。</p>
+          <div class="buttons"><a class="button primary" href="https://github.com/James0573" target="_blank" rel="noreferrer">访问 GitHub</a></div>
+        </div>
+      </section>
+
+
+      
       
 
       
@@ -563,6 +565,8 @@
           role: "构建训练集、验证集和测试集，使用 AdamW 优化器与交叉熵损失训练分类层，并完成多轮训练及评估。技术栈：NLP、PyTorch、AdamW、Transformers、BERT、softmax、反向传播。",
           github: "https://github.com/James0573/BERT-based-Chinese-Review-Sentiment-Analysis"
         },
+        
+
         beamforming: {
           title: "基于 MLP 神经网络的相控阵波束指向优化算法",
           category: "深度学习", categoryClass: "tag-deep-learning",
