@@ -278,6 +278,7 @@
       .tag-python { color: #b54708; background: #ffead5; }
       .tag-circuit { color: #175cd3; background: #d1e9ff; }
       .tag-videotec { color: #ea61ff; background: #f2cdff; }
+      .tag-ai-app { color: #6941c6; background: #ede9fe; }
       .tag-2 { color: #f16cfb; background: #d1e9ff; }
       
       /* 卡片项目详情页 */
@@ -438,6 +439,14 @@
           <p>做过的一些小项目，涉及深度学习、python辅助开发、天线设计和视频技术等领域</p>
         </div>
         <div class="projects">
+          <a class="project project-link" href="#detail-rag-literature">
+            <div class="project-meta"><span class="project-number">校内项目 · 2026.10 至今</span><span class="project-tag tag-ai-app">AI应用开发</span><span class="project-tag tag-python">Python</span></div>
+            <div><h3>RAG 开发｜智能文献知识检索系统</h3><p>结合 MinerU、FAISS、父页面检索与模型重排序，实现文献知识检索和答案生成。</p></div>
+          </a>
+          <a class="project project-link" href="#detail-bert-sentiment">
+            <div class="project-meta"><span class="project-number">企业项目 · 2026.04—2026.05</span><span class="project-tag tag-deep-learning">深度学习</span><span class="project-tag tag-python">Python</span></div>
+            <div><h3>模型微调｜基于 BERT 的中文电商评论情感分类</h3><p>提取 BERT 的 CLS 特征训练分类层，实现电商直播评论正负面预测与播后量化分析。</p></div>
+          </a>
           <a class="project project-link" href="#detail-beamforming">
             <div class="project-meta">
               <span class="project-number">毕业设计</span>
@@ -538,6 +547,22 @@
     </section>
     <script>
       const projectInfo = {
+        "rag-literature": {
+          title: "RAG 开发｜智能文献知识检索系统",
+          category: "AI应用开发", categoryClass: "tag-ai-app",
+          lead: "校内项目 · 2026.10 至今 · 面向课题组实验室需求的文献知识检索系统。",
+          overview: "通过 MinerU 解析文档并切分，完成 Embedding 向量化与 FAISS 索引构建；使用 Qwen3.7plus 生成检索增强答案，并搭建 Streamlit 交互界面。",
+          role: "开发知识库检索流程，结合模型重排序、父页面检索、提示词及思维链工程，实现知识库检索和推理答案生成。技术栈：LLM、LangChain、MinerU、Embedding、FAISS、Reranker、CoT、Pydantic、Streamlit。",
+          github: "https://github.com/James0573/RAG-cy"
+        },
+        "bert-sentiment": {
+          title: "模型微调｜基于 BERT 的中文电商评论情感分类",
+          category: "深度学习", categoryClass: "tag-deep-learning",
+          lead: "企业项目 · 2026.04—2026.05 · 面向电商直播场景的中文评论情感分类。",
+          overview: "采用 Google-Bert-Chinese 预训练模型，提取主干网络的 CLS 特征，构建线性分类层，实现电商直播实时正负面评论预测与播后评论量化分析。",
+          role: "构建训练集、验证集和测试集，使用 AdamW 优化器与交叉熵损失训练分类层，并完成多轮训练及评估。技术栈：NLP、PyTorch、AdamW、Transformers、BERT、softmax、反向传播。",
+          github: "https://github.com/James0573/BERT-based-Chinese-Review-Sentiment-Analysis"
+        },
         beamforming: {
           title: "基于 MLP 神经网络的相控阵波束指向优化算法",
           category: "深度学习", categoryClass: "tag-deep-learning",
@@ -593,6 +618,7 @@
           if (key) history.replaceState(null, "", "#projects");
           return;
         }
+        const github = project.github ? `<p><a href="${project.github}" target="_blank" rel="noreferrer">查看 GitHub 项目源码 →</a></p>` : "";
         const doi = project.doi ? `<p><a href="${project.doi}" target="_blank" rel="noreferrer">查看论文 DOI →</a></p>` : "";
         document.getElementById("project-detail-content").innerHTML = `
           <span class="project-tag ${project.categoryClass}">${project.category}</span>
@@ -600,7 +626,7 @@
           <p class="lead">${project.lead}</p>
           <div class="detail-grid">
             <article class="detail-panel"><h3>项目内容</h3><p>${project.overview}</p><h3>负责工作与说明</h3><p>${project.role}</p>${doi}</article>
-            <article class="detail-panel"><h3>代码与资料</h3><p class="detail-placeholder">把代表性代码或技术资料放在这里，注意不要包含密钥或个人信息。</p><pre class="detail-code"><code>// 在这里粘贴项目代码</code></pre></article>
+            <article class="detail-panel"><h3>代码与资料</h3>${github}<p class="detail-placeholder">把代表性代码或技术资料放在这里，注意不要包含密钥或个人信息。</p><pre class="detail-code"><code>// 在这里粘贴项目代码</code></pre></article>
             <article class="detail-panel"><h3>图片与视频</h3><div class="detail-media-placeholder">添加图片：将文件放入项目目录后，用 &lt;img class="detail-media" src="images/图片名.png" alt="图片说明"&gt; 替换此提示。<br><br>添加视频：用 &lt;video class="detail-media" controls src="media/视频名.mp4"&gt;&lt;/video&gt; 替换此提示。</div></article>
           </div>`;
       }
